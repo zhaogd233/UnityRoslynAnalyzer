@@ -23,7 +23,7 @@ namespace Microsoft.Unity.Analyzers;
 [DiagnosticAnalyzer(LanguageNames.CSharp)]
 public class FileWithNullableAnalyzer : DiagnosticAnalyzer
 {
-	private const string RuleId = "UNT0040";
+	private const string RuleId = "ZGD001";
 
 	internal static readonly DiagnosticDescriptor Rule = new(
 		id: RuleId,
