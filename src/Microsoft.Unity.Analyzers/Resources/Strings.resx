@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="EmptyUnityMessageCodeFixTitle" xml:space="preserve">
+    <value>移除空的Unity消息</value>
+  </data>
+  <data name="EmptyUnityMessageDiagnosticDescription" xml:space="preserve">
+    <value>即使Unity消息为空，运行时也会调用它们。移除它们以避免不必要的处理。</value>
+  </data>
+  <data name="EmptyUnityMessageDiagnosticMessageFormat" xml:space="preserve">
+    <value>Unity消息'{0}'为空。</value>
+    <comment>{0}是方法名</comment>
+  </data>
+  <data name="EmptyUnityMessageDiagnosticTitle" xml:space="preserve">
+    <value>空的Unity消息</value>
+  </data>
+  <data name="TagComparisonCodeFixTitle" xml:space="preserve">
+    <value>使用CompareTag方法</value>
+  </data>
+  <data name="TagComparisonDiagnosticDescription" xml:space="preserve">
+    <value>使用==比较标签比使用内置的CompareTag方法慢。</value>
+  </data>
+  <data name="TagComparisonDiagnosticMessageFormat" xml:space="preserve">
+    <value>使用==比较标签效率低下。</value>
+  </data>
+  <data name="TagComparisonDiagnosticTitle" xml:space="preserve">
+    <value>低效的标签比较</value>
+  </data>
+  <data name="NonGenericGetComponentCodeFixTitle" xml:space="preserve">
+    <value>使用泛型形式的GetComponent</value>
+  </data>
+  <data name="NonGenericGetComponentDiagnosticDescription" xml:space="preserve">
+    <value>优先使用泛型形式的GetComponent以实现类型安全。</value>
+  </data>
+  <data name="NonGenericGetComponentDiagnosticMessageFormat" xml:space="preserve">
+    <value>方法'{0}'有更优的泛型重载。</value>
+    <comment>{0}是方法名</comment>
+  </data>
+  <data name="NonGenericGetComponentDiagnosticTitle" xml:space="preserve">
+    <value>使用非泛型GetComponent</value>
+  </data>
+  <data name="UpdateWithoutFixedDeltaTimeCodeFixTitle" xml:space="preserve">
+    <value>使用Time.deltaTime</value>
+  </data>
+  <data name="UpdateWithoutFixedDeltaTimeDiagnosticDescription" xml:space="preserve">
+    <value>Update依赖于帧率。使用Time.deltaTime代替Time.fixedDeltaTime。</value>
+  </data>
+  <data name="UpdateWithoutFixedDeltaTimeDiagnosticMessageFormat" xml:space="preserve">
+    <value>Update应使用Time.deltaTime。</value>
+  </data>
+  <data name="UpdateWithoutFixedDeltaTimeDiagnosticTitle" xml:space="preserve">
+    <value>在Update中使用Time.fixedDeltaTime</value>
+  </data>
+  <data name="FixedUpdateWithoutDeltaTimeCodeFixTitle" xml:space="preserve">
+    <value>使用Time.fixedDeltaTime</value>
+  </data>
+  <data name="FixedUpdateWithoutDeltaTimeDiagnosticDescription" xml:space="preserve">
+    <value>FixedUpdate独立于帧率。使用Time.fixedDeltaTime代替Time.deltaTime。</value>
+  </data>
+  <data name="FixedUpdateWithoutDeltaTimeDiagnosticMessageFormat" xml:space="preserve">
+    <value>FixedUpdate应使用Time.fixedDeltaTime。</value>
+  </data>
+  <data name="FixedUpdateWithoutDeltaTimeDiagnosticTitle" xml:space="preserve">
+    <value>在FixedUpdate中使用Time.deltaTime</value>
+  </data>
+  <data name="InitializeOnLoadStaticCtorCodeFixTitle" xml:space="preserve">
+    <value>添加静态构造函数</value>
+  </data>
+  <data name="InitializeOnLoadStaticCtorDiagnosticDescription" xml:space="preserve">
+    <value>当对类应用InitializeOnLoad属性时，提供一个静态构造函数。这将在编辑器启动时调用它。</value>
+  </data>
+  <data name="InitializeOnLoadStaticCtorDiagnosticMessageFormat" xml:space="preserve">
+    <value>使用InitializeOnLoad属性装饰的类'{0}'缺少静态构造函数。</value>
+    <comment>{0}是类型名</comment>
+  </data>
+  <data name="InitializeOnLoadStaticCtorDiagnosticTitle" xml:space="preserve">
+    <value>使用InitializeOnLoad时缺少静态构造函数</value>
+  </data>
+  <data name="MessageSignatureCodeFixTitle" xml:space="preserve">
+    <value>修复消息签名</value>
+  </data>
+  <data name="MessageSignatureDiagnosticDescription" xml:space="preserve">
+    <value>此Unity消息使用了不正确的方法签名。</value>
+  </data>
+  <data name="MessageSignatureDiagnosticMessageFormat" xml:space="preserve">
+    <value>Unity消息'{0}'的签名不正确。</value>
+    <comment>{0}是方法名</comment>
+  </data>
+  <data name="MessageSignatureDiagnosticTitle" xml:space="preserve">
+    <value>不正确的消息签名</value>
+  </data>
+  <data name="UnityObjectNullCoalescingCodeFixTitle" xml:space="preserve">
+    <value>使用null比较</value>
+  </data>
+  <data name="UnityObjectNullCoalescingDiagnosticDescription" xml:space="preserve">
+    <value>Unity重写了Unity对象的null比较运算符，这与null合并运算符不兼容。</value>
+  </data>
+  <data name="UnityObjectNullCoalescingDiagnosticMessageFormat" xml:space="preserve">
+    <value>Unity对象不应使用null合并。</value>
+  </data>
+  <data name="UnityObjectNullCoalescingDiagnosticTitle" xml:space="preserve">
+    <value>在Unity对象上使用null合并</value>
+  </data>
+  <data name="UnityObjectNullPropagationCodeFixTitle" xml:space="preserve">
+    <value>使用null比较</value>
+  </data>
+  <data name="UnityObjectNullPropagationDiagnosticDescription" xml:space="preserve">
+    <value>Unity重写了Unity对象的null比较运算符，这与null传播不兼容。</value>
+  </data>
+  <data name="UnityObjectNullPropagationDiagnosticMessageFormat" xml:space="preserve">
+    <value>Unity对象不应使用null传播。</value>
+  </data>
+  <data name="UnityObjectNullPropagationDiagnosticTitle" xml:space="preserve">
+    <value>在Unity对象上使用null传播</value>
+  </data>
+  <data name="UnityObjectNullCoalescingSuppressorJustification" xml:space="preserve">
+    <value>Unity对象不应使用null合并。</value>
+  </data>
+  <data name="UnityObjectIfNullCoalescingSuppressorJustification" xml:space="preserve">
+    <value>Unity对象不应使用if null合并。</value>
+  </data>
+  <data name="UnityObjectNullPropagationSuppressorJustification" xml:space="preserve">
+    <value>Unity对象不应使用null传播。</value>
+  </data>
+  <data name="CreateMonoBehaviourInstanceCodeFixTitle" xml:space="preserve">
+    <value>使用gameObject.AddComponent()</value>
+  </data>
+  <data name="CreateMonoBehaviourInstanceDiagnosticDescription" xml:space="preserve">
+    <value>使用AddComponent()创建MonoBehaviours。MonoBehaviour组件需要附加到GameObject上。</value>
+  </data>
+  <data name="CreateComponentInstanceDiagnosticMessageFormat" xml:space="preserve">
+    <value>组件'{0}'不应直接实例化。</value>
+    <comment>{0}是类型名</comment>
+  </data>
+  <data name="CreateComponentInstanceDiagnosticTitle" xml:space="preserve">
+    <value>组件实例创建</value>
+  </data>
+  <data name="CreateScriptableObjectInstanceCodeFixTitle" xml:space="preserve">
+    <value>使用ScriptableObject.CreateInstance()</value>
+  </data>
+  <data name="CreateScriptableObjectInstanceDiagnosticDescription" xml:space="preserve">
+    <value>使用CreateInstance()创建ScriptableObject。为了处理Unity消息方法，Unity引擎需要创建ScriptableObject。</value>
+  </data>
+  <data name="CreateScriptableObjectInstanceDiagnosticMessageFormat" xml:space="preserve">
+    <value>ScriptableObject'{0}'不应直接实例化。</value>
+    <comment>{0}是类型名</comment>
+  </data>
+  <data name="CreateScriptableObjectInstanceDiagnosticTitle" xml:space="preserve">
+    <value>ScriptableObject实例创建</value>
+  </data>
+  <data name="MessageSuppressorJustification" xml:space="preserve">
+    <value>Unity运行时调用Unity消息。</value>
+  </data>
+  <data name="ReadonlySerializedFieldSuppressorJustification" xml:space="preserve">
+    <value>不要将使用序列化属性装饰的字段标记为只读。</value>
+  </data>
+  <data name="UnusedSerializedFieldSuppressorJustification" xml:space="preserve">
+    <value>不要将使用序列化属性装饰的私有字段标记为未使用。</value>
+  </data>
+  <data name="NeverAssignedSerializedFieldSuppressorJustification" xml:space="preserve">
+    <value>不要将使用序列化属性装饰的字段标记为从未赋值。</value>
+  </data>
+  <data name="UnusedMethodSuppressorJustification" xml:space="preserve">
+    <value>不要将使用Invoke/InvokeRepeating或StartCoroutine/StopCoroutine的私有方法标记为未使用。</value>
+  </data>
+  <data name="UnusedCoroutineReturnValueCodeFixTitle" xml:space="preserve">
+    <value>使用StartCoroutine()</value>
+  </data>
+  <data name="UnusedCoroutineReturnValueDiagnosticDescription" xml:space="preserve">
+    <value>使用StartCoroutine()启动协程。直接调用协程方法将导致协程永远不会执行。</value>
+  </data>
+  <data name="UnusedCoroutineReturnValueDiagnosticMessageFormat" xml:space="preserve">
+    <value>协程'{0}'应使用StartCoroutine()调用。</value>
+    <comment>{0}是方法名</comment>
+  </data>
+  <data name="UnusedCoroutineReturnValueDiagnosticTitle" xml:space="preserve">
+    <value>未使用的Unity协程</value>
+  </data>
+  <data name="UnusedMethodContextMenuSuppressorJustification" xml:space="preserve">
+    <value>不要将具有MenuItem/ContextMenu属性或由具有ContextMenuItem属性的字段引用的方法标记为未使用。</value>
+  </data>
+  <data name="ReadonlyContextMenuItemJustification" xml:space="preserve">
+    <value>不要将使用ContextMenuItem属性装饰的字段标记为只读。</value>
+  </data>
+  <data name="UnusedContextMenuItemJustification" xml:space="preserve">
+    <value>不要将使用ContextMenuItem属性装饰的字段标记为未使用。</value>
+  </data>
+  <data name="ImproperSerializeFieldCodeFixTitle" xml:space="preserve">
+    <value>移除SerializeField属性</value>
+  </data>
+  <data name="ImproperSerializeFieldDiagnosticDescription" xml:space="preserve">
+    <value>SerializeField属性不适用于属性，并且对于公共字段是多余的。</value>
+  </data>
+  <data name="ImproperSerializeFieldDiagnosticMessageFormat" xml:space="preserve">
+    <value>SerializeField属性对于属性或字段'{0}'无效或冗余。</value>
+    <comment>{0}是使用SerializeField属性声明的标识符</comment>
+  </data>
+  <data name="ImproperSerializeFieldDiagnosticTitle" xml:space="preserve">
+    <value>移除无效的SerializeField属性</value>
+  </data>
+  <data name="GetComponentIncorrectTypeDiagnosticDescription" xml:space="preserve">
+    <value>GetComponent仅支持Unity组件或接口类型的参数。</value>
+  </data>
+  <data name="GetComponentIncorrectTypeDiagnosticMessageFormat" xml:space="preserve">
+    <value>'{0}'不是Unity组件。</value>
+    <comment>{0}是传递给GetComponent的参数类型</comment>
+  </data>
+  <data name="GetComponentIncorrectTypeDiagnosticTitle" xml:space="preserve">
+    <value>调用GetComponent的类型无效</value>
+  </data>
+  <data name="LoadAttributeMethodSuppressorJustification" xml:space="preserve">
+    <value>不要将使用InitializeOnLoadMethod、RuntimeInitializeOnLoadMethod或DidReloadScripts属性装饰的私有方法标记为未使用。</value>
+  </data>
+  <data name="MethodInvocationNameOfCodeFixTitle" xml:space="preserve">
+    <value>使用nameof运算符</value>
+  </data>
+  <data name="MethodInvocationDiagnosticDescription" xml:space="preserve">
+    <value>优先使用nameof或直接调用以实现类型安全。</value>
+  </data>
+  <data name="MethodInvocationDiagnosticMessageFormat" xml:space="preserve">
+    <value>方法'{0}'使用字符串字面量调用。</value>
+    <comment>{0}是方法名</comment>
+  </data>
+  <data name="MethodInvocationDiagnosticTitle" xml:space="preserve">
+    <value>获取方法名称的不安全方式</value>
+  </data>
+  <data name="MethodInvocationDirectCallCodeFixTitle" xml:space="preserve">
+    <value>使用直接调用</value>
+  </data>
+  <data name="LoadAttributeMethodCodeFixTitle" xml:space="preserve">
+    <value>修复方法签名</value>
+  </data>
+  <data name="LoadAttributeMethodDiagnosticDescription" xml:space="preserve">
+    <value>Unity需要使用InitializeOnLoadMethod、RuntimeInitializeOnLoadMethod或DidReloadScripts属性装饰的方法是静态且无参数的。否则Unity要么不会调用它，要么会抛出NullReferenceException。</value>
+  </data>
+  <data name="LoadAttributeMethodDiagnosticMessageFormat" xml:space="preserve">
+    <value>使用InitializeOnLoadMethod、RuntimeInitializeOnLoadMethod或DidReloadScripts属性装饰的方法'{0}'必须是静态且无参数的。</value>
+    <comment>{0}是使用*InitializeOnLoadMethod属性声明的标识符</comment>
+  </data>
+  <data name="LoadAttributeMethodDiagnosticTitle" xml:space="preserve">
+    <value>使用静态无参数方法</value>
+  </data>
+  <data name="SetPixelsMethodUsageDiagnosticDescription" xml:space="preserve">
+    <value>与SetPixels相比，SetPixels32速度更快且使用更少内存。</value>
+  </data>
+  <data name="SetPixelsMethodUsageDiagnosticMessageFormat" xml:space="preserve">
+    <value>'{0}'比SetPixels32慢。</value>
+    <comment>{0}是方法名</comment>
+  </data>
+  <data name="SetPixelsMethodUsageDiagnosticTitle" xml:space="preserve">
+    <value>SetPixels调用速度慢</value>
+  </data>
+  <data name="NullableReferenceTypesSuppressorJustification" xml:space="preserve">
+    <value>从'UnityEngine.Object'派生的对象无法初始化。</value>
+  </data>
+  <data name="ReflectionDiagnosticDescription" xml:space="preserve">
+    <value>不应在性能关键消息中使用System.Reflection功能。</value>
+  </data>
+  <data name="ReflectionDiagnosticMessageFormat" xml:space="preserve">
+    <value>在性能关键消息'{0}'中检测到System.Reflection使用。</value>
+    <comment>{0}是方法名</comment>
+  </data>
+  <data name="ReflectionDiagnosticTitle" xml:space="preserve">
+    <value>在性能关键消息中使用System.Reflection功能</value>
+  </data>
+  <data name="SetPositionAndRotationCodeFixTitle" xml:space="preserve">
+    <value>使用SetPositionAndRotation()方法</value>
+  </data>
+  <data name="SetPositionAndRotationDiagnosticDescription" xml:space="preserve">
+    <value>优先使用SetPositionAndRotation()方法。</value>
+  </data>
+  <data name="SetPositionAndRotationDiagnosticMessageFormat" xml:space="preserve">
+    <value>顺序分配位置和旋转可以进行优化。</value>
+  </data>
+  <data name="SetPositionAndRotationDiagnosticTitle" xml:space="preserve">
+    <value>低效的位置/旋转分配</value>
+  </data>
+  <data name="ImproperMenuItemMethodCodeFixTitle" xml:space="preserve">
+    <value>使用静态方法</value>
+  </data>
+  <data name="ImproperMenuItemMethodDiagnosticDescription" xml:space="preserve">
+    <value>MenuItem只能用于静态方法。</value>
+  </data>
+  <data name="ImproperMenuItemMethodDiagnosticMessageFormat" xml:space="preserve">
+    <value>这不是静态方法。</value>
+  </data>
+  <data name="ImproperMenuItemMethodDiagnosticTitle" xml:space="preserve">
+    <value>使方法变为静态</value>
+  </data>
+  <data name="IndirectionMessageCodeFixTitle" xml:space="preserve">
+    <value>移除间接调用</value>
+  </data>
+  <data name="IndirectionMessageDiagnosticDescription" xml:space="preserve">
+    <value>不要使用不必要的间接调用。</value>
+  </data>
+  <data name="IndirectionMessageDiagnosticMessageFormat" xml:space="preserve">
+    <value>间接调用是冗余的</value>
+  </data>
+  <data name="IndirectionMessageDiagnosticTitle" xml:space="preserve">
+    <value>间接调用</value>
+  </data>
+  <data name="ProtectedUnityMessageCodeFixTitle" xml:space="preserve">
+    <value>使Unity消息变为protected</value>
+  </data>
+  <data name="ProtectedUnityMessageDiagnosticDescription" xml:space="preserve">
+    <value>Unity消息应为protected。</value>
+  </data>
+  <data name="ProtectedUnityMessageDiagnosticMessageFormat" xml:space="preserve">
+    <value>Unity消息应为protected。</value>
+  </data>
+  <data name="ProtectedUnityMessageDiagnosticTitle" xml:space="preserve">
+    <value>优先使用protected Unity消息</value>
+  </data>
+  <data name="UnityObjectCoalescingAssignmentDiagnosticDescription" xml:space="preserve">
+    <value>Unity重写了Unity对象的null比较运算符，这与合并赋值不兼容。</value>
+  </data>
+  <data name="UnityObjectCoalescingAssignmentDiagnosticMessageFormat" xml:space="preserve">
+    <value>Unity对象不应使用合并赋值。</value>
+  </data>
+  <data name="UnityObjectCoalescingAssignmentDiagnosticTitle" xml:space="preserve">
+    <value>在Unity对象上使用合并赋值</value>
+  </data>
+  <data name="UnityObjectCoalescingAssignmentSuppressorJustification" xml:space="preserve">
+    <value>Unity对象不应使用合并赋值。</value>
+  </data>
+  <data name="UnityObjectCoalescingAssignmentCodeFixTitle" xml:space="preserve">
+    <value>使用null比较</value>
+  </data>
+  <data name="VectorMathCodeFixTitle" xml:space="preserve">
+    <value>重新排序操作数</value>
+  </data>
+  <data name="VectorMathDiagnosticDescription" xml:space="preserve">
+    <value>标量计算比向量计算更快。</value>
+  </data>
+  <data name="VectorMathDiagnosticMessageFormat" xml:space="preserve">
+    <value>重新排序操作数以获得更好的性能。</value>
+  </data>
+  <data name="VectorMathDiagnosticTitle" xml:space="preserve">
+    <value>优先使用标量计算而非向量计算</value>
+  </data>
+  <data name="InputGetKeyCodeFixTitle" xml:space="preserve">
+    <value>使用KeyCode参数</value>
+  </data>
+  <data name="InputGetKeyDiagnosticDescription" xml:space="preserve">
+    <value>优先使用带有KeyCode参数的方法重载。</value>
+  </data>
+  <data name="InputGetKeyDiagnosticMessageFormat" xml:space="preserve">
+    <value>存在带有KeyCode参数的方法重载。</value>
+  </data>
+  <data name="InputGetKeyDiagnosticTitle" xml:space="preserve">
+    <value>带有KeyCode参数的Input.GetKey重载</value>
+  </data>
+  <data name="TryGetComponentCodeFixTitle" xml:space="preserve">
+    <value>改用TryGetComponent</value>
+  </data>
+  <data name="TryGetComponentDiagnosticDescription" xml:space="preserve">
+    <value>TryGetComponent在失败时不会分配内存。</value>
+  </data>
+  <data name="TryGetComponentDiagnosticMessageFormat" xml:space="preserve">
+    <value>GetComponent即使未找到组件也会分配内存。</value>
+  </data>
+  <data name="TryGetComponentDiagnosticTitle" xml:space="preserve">
+    <value>GetComponent总是分配内存</value>
+  </data>
+  <data name="ThrowExpressionSuppressorJustification" xml:space="preserve">
+    <value>不要对Unity对象使用Throw表达式。</value>
+  </data>
+  <data name="ImplicitUsageAttributeSuppressorJustification" xml:space="preserve">
+    <value>不要将使用隐式使用属性装饰的私有成员标记为未使用。</value>
+  </data>
+  <data name="PropertyDrawerOnGUICodeFixTitle" xml:space="preserve">
+    <value>移除PropertyDrawer.OnGUI()调用</value>
+  </data>
+  <data name="PropertyDrawerOnGUIDiagnosticDescription" xml:space="preserve">
+    <value>PropertyDrawer.OnGUI()的默认实现将在检查器中显示"no GUI implemented"。</value>
+  </data>
+  <data name="PropertyDrawerOnGUIDiagnosticMessageFormat" xml:space="preserve">
+    <value>PropertyDrawer.OnGUI()将在检查器中显示"no GUI implemented"。</value>
+  </data>
+  <data name="PropertyDrawerOnGUIDiagnosticTitle" xml:space="preserve">
+    <value>不要调用PropertyDrawer.OnGUI()</value>
+  </data>
+  <data name="PhysicsAllocMethodUsageDiagnosticDescription" xml:space="preserve">
+    <value>避免使用分配内存的Physics函数版本。</value>
+  </data>
+  <data name="PhysicsAllocMethodUsageDiagnosticMessageFormat" xml:space="preserve">
+    <value>与'{0}'相比，'{1}'不分配内存。</value>
+  </data>
+  <data name="PhysicsAllocMethodUsageDiagnosticTitle" xml:space="preserve">
+    <value>使用不分配内存的物理API</value>
+  </data>
+  <data name="UnityObjectIsPatternCodeFixTitle" xml:space="preserve">
+    <value>使用null比较</value>
+  </data>
+  <data name="UnityObjectIsPatternDiagnosticDescription" xml:space="preserve">
+    <value>Unity重写了Unity对象的null比较运算符，这与使用null进行模式匹配不兼容。</value>
+  </data>
+  <data name="UnityObjectIsPatternDiagnosticMessageFormat" xml:space="preserve">
+    <value>Unity对象不应使用与null的模式匹配。</value>
+  </data>
+  <data name="UnityObjectIsPatternDiagnosticTitle" xml:space="preserve">
+    <value>在Unity对象上使用与null的模式匹配</value>
+  </data>
+  <data name="DestroyTransformCodeFixTitle" xml:space="preserve">
+    <value>使用gameObject代替</value>
+  </data>
+  <data name="DestroyTransformDiagnosticDescription" xml:space="preserve">
+    <value>无法销毁GameObject的Transform组件，但可以销毁整个GameObject。</value>
+  </data>
+  <data name="DestroyTransformDiagnosticMessageFormat" xml:space="preserve">
+    <value>不允许在Transform上调用Destroy或DestroyImmediate。</value>
+  </data>
+  <data name="DestroyTransformDiagnosticTitle" xml:space="preserve">
+    <value>在Transform上调用Destroy或DestroyImmediate</value>
+  </data>
+  <data name="AssetOperationInLoadAttributeMethodDiagnosticDescription" xml:space="preserve">
+    <value>应避免在LoadAttribute方法中进行资源操作，例如资源加载。</value>
+  </data>
+  <data name="AssetOperationInLoadAttributeMethodDiagnosticMessageFormat" xml:space="preserve">
+    <value>避免在LoadAttribute方法中进行资源操作。</value>
+  </data>
+  <data name="AssetOperationInLoadAttributeMethodDiagnosticTitle" xml:space="preserve">
+    <value>在LoadAttribute方法中进行资源操作</value>
+  </data>
+  <data name="SetLocalPositionAndRotationCodeFixTitle" xml:space="preserve">
+    <value>使用SetLocalPositionAndRotation()方法</value>
+  </data>
+  <data name="SetLocalPositionAndRotationDiagnosticDescription" xml:space="preserve">
+    <value>优先使用SetLocalPositionAndRotation()方法。</value>
+  </data>
+  <data name="SetLocalPositionAndRotationDiagnosticMessageFormat" xml:space="preserve">
+    <value>顺序分配localPosition和localRotation可以进行优化。</value>
+  </data>
+  <data name="SetLocalPositionAndRotationDiagnosticTitle" xml:space="preserve">
+    <value>低效的localPosition/localRotation分配</value>
+  </data>
+  <data name="ImproperMessageCaseCodeFixTitle" xml:space="preserve">
+    <value>修复消息大小写</value>
+  </data>
+  <data name="ImproperMessageCaseDiagnosticDescription" xml:space="preserve">
+    <value>此Unity消息使用了不正确的方法大小写</value>
+  </data>
+  <data name="ImproperMessageCaseDiagnosticMessageFormat" xml:space="preserve">
+    <value>Unity消息'{0}'的大小写不正确</value>
+    <comment>{0}是方法名</comment>
+  </data>
+  <data name="ImproperMessageCaseDiagnosticTitle" xml:space="preserve">
+    <value>不正确的大小写消息</value>
+  </data>
+  <data name="Vector3ConversionCodeFixTitle" xml:space="preserve">
+    <value>使用内置转换</value>
+  </data>
+  <data name="Vector3ConversionDiagnosticDescription" xml:space="preserve">
+    <value>Vector3可以转换为Vector2。（z分量被丢弃）</value>
+  </data>
+  <data name="Vector3ConversionDiagnosticMessageFormat" xml:space="preserve">
+    <value>Vector3可以转换为Vector2。</value>
+  </data>
+  <data name="Vector3ConversionDiagnosticTitle" xml:space="preserve">
+    <value>Vector3可以转换为Vector2。</value>
+  </data>
+  <data name="Vector2ConversionCodeFixTitle" xml:space="preserve">
+    <value>使用内置转换</value>
+  </data>
+  <data name="Vector2ConversionDiagnosticDescription" xml:space="preserve">
+    <value>Vector2可以转换为Vector3。（z分量设置为0）</value>
+  </data>
+  <data name="Vector2ConversionDiagnosticMessageFormat" xml:space="preserve">
+    <value>Vector2可以转换为Vector3。</value>
+  </data>
+  <data name="Vector2ConversionDiagnosticTitle" xml:space="preserve">
+    <value>Vector2可以转换为Vector3。</value>
+  </data>
+  <data name="UnityObjectUseIsNullSuppressorJustification" xml:space="preserve">
+    <value>优先使用引用相等性</value>
+  </data>
+  <data name="GetPositionAndRotationCodeFixTitle" xml:space="preserve">
+    <value>使用GetPositionAndRotation()方法</value>
+  </data>
+  <data name="GetPositionAndRotationDiagnosticDescription" xml:space="preserve">
+    <value>优先使用GetPositionAndRotation()方法。</value>
+  </data>
+  <data name="GetPositionAndRotationDiagnosticMessageFormat" xml:space="preserve">
+    <value>顺序读取位置和旋转可以进行优化。</value>
+  </data>
+  <data name="GetPositionAndRotationDiagnosticTitle" xml:space="preserve">
+    <value>低效的位置/旋转读取</value>
+  </data>
+  <data name="GetLocalPositionAndRotationCodeFixTitle" xml:space="preserve">
+    <value>使用GetLocalPositionAndRotation()方法</value>
+  </data>
+  <data name="GetLocalPositionAndRotationDiagnosticDescription" xml:space="preserve">
+    <value>优先使用GetLocalPositionAndRotation()方法。</value>
+  </data>
+  <data name="GetLocalPositionAndRotationDiagnosticMessageFormat" xml:space="preserve">
+    <value>顺序读取localPosition和localRotation可以进行优化。</value>
+  </data>
+  <data name="GetLocalPositionAndRotationDiagnosticTitle" xml:space="preserve">
+    <value>低效的localPosition/localRotation读取</value>
+  </data>
+  <data name="CacheYieldInstructionAnalyzerCodeFixTitle" xml:space="preserve">
+    <value>缓存WaitForSeconds调用</value>
+  </data>
+  <data name="CacheYieldInstructionAnalyzerDiagnosticDescription" xml:space="preserve">
+    <value>创建WaitForSeconds实例会影响内存。</value>
+  </data>
+  <data name="CacheYieldInstructionAnalyzerDiagnosticMessageFormat" xml:space="preserve">
+    <value>缓存WaitForSeconds调用而不是创建新实例。</value>
+  </data>
+  <data name="CacheYieldInstructionAnalyzerDiagnosticTitle" xml:space="preserve">
+    <value>WaitForSeconds缓存</value>
+  </data>
+  <data name="RequireComponentAnalyzerCodeFixTitle" xml:space="preserve">
+    <value>使用RequireComponent属性</value>
+  </data>
+  <data name="RequireComponentAnalyzerDiagnosticDescription" xml:space="preserve">
+    <value>RequireComponent属性自动添加所需组件作为依赖项。</value>
+  </data>
+  <data name="RequireComponentAnalyzerDiagnosticMessageFormat" xml:space="preserve">
+    <value>当自调用GetComponent时使用RequireComponent属性</value>
+  </data>
+  <data name="RequireComponentAnalyzerDiagnosticTitle" xml:space="preserve">
+    <value>当自调用GetComponent时使用RequireComponent属性</value>
+  </data>
+  <data name="CodeStyleSuppressorJustification" xml:space="preserve">
+    <value>Unity运行时调用Unity消息。</value>
+  </data>
+  <data name="FileWithNullableCodeFixTitle" xml:space="preserve">
+    <value>增加 #nullable enable/restore</value>
+  </data>
+  <data name="FileWithNullableDiagnosticDescription" xml:space="preserve">
+    <value>新增MonoBehaviour脚本必须开启Nullable</value>
+  </data>
+  <data name="FileWithNullableDiagnosticMessageFormat" xml:space="preserve">
+    <value>新增MonoBehaviour脚本必须开启Nullable</value>
+  </data>
+  <data name="FileWithNullableDiagnosticTitle" xml:space="preserve">
+    <value>新增MonoBehaviour脚本必须开启Nullable</value>
+  </data>
+</root>
